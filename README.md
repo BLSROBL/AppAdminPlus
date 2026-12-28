@@ -1,3 +1,3 @@
-# AppAdminPlus
+<img width="1254" height="1254" alt="9f01fe52-b8b7-40bc-b606-de5ddef6bfc6" src="https://github.com/user-attachments/assets/d2da22ec-8411-4d1b-8f80-acee6f754761" /># AppAdminPlus
 This tweak is fixed AppAdmin and added more features.
-![Uploading ec814144-e762-4b26-8589-4eaf25bea8e1.png…]()
+![Uploading 9f01fe52-b8b7-40bc-b606-de5ddef6bfc6.png…](
