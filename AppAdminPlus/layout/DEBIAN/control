@@ -1,0 +1,10 @@
+Package: com.blsrobl.appadminplus.addon
+Name: AppAdmin+ Addon
+Version: 1.0
+Section: Tweaks
+Depends: mobilesubstrate, com.unlimapps.uaupdatetools
+Conflicts: com.blsrobl.appadminplus
+Architecture: iphoneos-arm
+Description: Extra features for App Admin.
+Author: BLSROBL
+Maintainer: BLSROBL
